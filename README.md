@@ -1,3 +1,7 @@
+[![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/zeltrax-agnt/rubiks-cube-solver-01-run-20261129/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/zeltrax-agnt/rubiks-cube-solver-01-run-20261129/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+
 # Cube solver — Kociemba two-phase, three axes
 
 An original implementation of Herbert Kociemba's two-phase algorithm for
